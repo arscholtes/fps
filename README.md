@@ -10,6 +10,12 @@ live in [SKILL.md](SKILL.md) — this file is just setup.
 | Produces | draft PRs | decisions and answers | merged work | notices | explanations |
 | Never | marks ready, lands | writes app code, orchestrates | starts new work | fixes app code, restarts things | writes code, pads, flatters |
 
+## Where this fits
+
+[![What runs where across the whole system, today and planned](https://raw.githubusercontent.com/arscholtes/shining_beacon_media/main/docs/system-map.svg)](https://github.com/arscholtes/shining_beacon_media/blob/main/docs/system-map.svg)
+
+These sessions run on the build machine. The picture lives in shining_beacon_media, and every repo in the system shows that same file.
+
 ## Requirements
 
 - macOS (tab colouring and `fps code`/`fps mine` assume it; iTerm2 for the tab launcher)
